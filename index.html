@@ -67,7 +67,10 @@
     }
     a { color: inherit; }
     a:focus-visible, button:focus-visible { outline: 2px solid var(--teal-light); outline-offset: 4px; }
-    .wrap { max-width: 1320px; }
+    .wrap { max-width: 1600px; margin-inline: auto; }
+    /* Section divider lines run edge to edge on any screen width */
+    .partners, .work, .chain, .band { position: relative; border-top: 0 !important; }
+    .partners::before, .work::before, .chain::before, .band::before { content: ""; position: absolute; top: 0; left: 50%; width: 100vw; margin-left: -50vw; height: 1px; background: var(--line); pointer-events: none; }
 
     /* Header */
     header { position: relative; z-index: 3; }
@@ -251,6 +254,9 @@
     .network p { margin: 0; font-family: var(--serif); font-style: italic; font-size: clamp(1.125rem, 1.7vw, 1.375rem); line-height: 1.55; color: var(--soft); }
     .network-body { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
     .compass-logo { display: block; width: 240px; height: auto; opacity: .85; }
+    a.ext { text-decoration: none; border-bottom: 1px solid var(--teal-light); transition: color 200ms var(--ease); }
+    a.ext:hover { color: var(--teal-light); }
+    .service .proof { margin-top: 8px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 0.875rem; line-height: 1.6; color: var(--muted); }
     .network strong { font-weight: 500; color: var(--paper); }
 
     /* Founder */
@@ -425,6 +431,8 @@
           <li><img src="https://www.tevapharm.com/globalassets/scs-branded-images/generic/teva-logo.svg" alt="Teva" height="32" referrerpolicy="no-referrer"></li>
           <li><img src="https://www.supherb.co.il/wp-content/uploads/2022/01/logo.svg" alt="Supherb" height="32" referrerpolicy="no-referrer"></li>
           <li><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAQKePX_-X5akMuTCTeD0Rsusb5B8MHsN37n6GjWpCcg&amp;s=10" alt="Peer Pharm" height="32" referrerpolicy="no-referrer"></li>
+          <li><img src="https://churishop.co.il/src/img/logo.png" alt="Churi Distribution" height="32" referrerpolicy="no-referrer"></li>
+          <li><img src="https://innovationisrael.org.il/en/wp-content/uploads/sites/3/2024/07/CMYKlogo_left_black1_small400x118.png" alt="Israel Innovation Authority" height="32" referrerpolicy="no-referrer"></li>
           <li><img src="https://shor.co.il/wp-content/uploads/2026/03/logo11.svg" alt="Shor Tabachnik" height="32" referrerpolicy="no-referrer"></li>
           <li><img src="https://www.altman.co.il/wp-content/uploads/2025/11/34210_EN_Logo-01.png" alt="Altman" height="32" referrerpolicy="no-referrer"></li>
           <li><img src="https://companieslogo.com/img/orig/STRS.TA_BIG-5331a6cf.svg?t=1751136651" alt="Strauss Group" height="32" referrerpolicy="no-referrer"></li>
@@ -433,9 +441,8 @@
           <li><img src="https://www.noveltypharma.com/wp-content/uploads/2024/05/novelty-pharma-logo-red-retina.png" alt="Novelty Pharma" height="32" referrerpolicy="no-referrer"></li>
           <li><img src="https://sanaplus.com/wp-content/uploads/2022/01/sanaplus-logo2.svg" alt="Sana+" height="32" class="logo-sm" referrerpolicy="no-referrer"></li>
           <li><img src="https://storage.googleapis.com/cdn-activ-inside-site-20/production/2021/02/logo-activinside.png" alt="Activ&#39;Inside" height="32" referrerpolicy="no-referrer"></li>
-          <li><img src="https://phyteo-laboratoire.com/wp-content/uploads/2026/04/LOGO-PHYTEO-QUADRI-1.png" alt="Phyteo" height="32" referrerpolicy="no-referrer"></li>
+          <li><img src="https://static.neopse.com/medias/p/807/site/f4/6e/13/f46e134087672f577fd13ad16d200a786c49ad74.png?v=v1" alt="Phyteo" height="32" referrerpolicy="no-referrer"></li>
           <li><img src="https://cvetevepruvetka.store/wp-content/uploads/2025/08/proviotic-logo.png" alt="Proviotic" height="32" referrerpolicy="no-referrer"></li>
-          <li><img src="/logos/biobar.svg" alt="BioBar" height="32" referrerpolicy="no-referrer"></li>
           <li><img src="https://mayven.co/cdn/shop/files/Layer_1_110x.svg?v=1694513325" alt="Mayven" height="32" referrerpolicy="no-referrer"></li>
         </ul>
         <ul aria-hidden="true">
@@ -443,6 +450,8 @@
           <li><img src="https://www.tevapharm.com/globalassets/scs-branded-images/generic/teva-logo.svg" alt="Teva" height="32" referrerpolicy="no-referrer"></li>
           <li><img src="https://www.supherb.co.il/wp-content/uploads/2022/01/logo.svg" alt="Supherb" height="32" referrerpolicy="no-referrer"></li>
           <li><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAQKePX_-X5akMuTCTeD0Rsusb5B8MHsN37n6GjWpCcg&amp;s=10" alt="Peer Pharm" height="32" referrerpolicy="no-referrer"></li>
+          <li><img src="https://churishop.co.il/src/img/logo.png" alt="Churi Distribution" height="32" referrerpolicy="no-referrer"></li>
+          <li><img src="https://innovationisrael.org.il/en/wp-content/uploads/sites/3/2024/07/CMYKlogo_left_black1_small400x118.png" alt="Israel Innovation Authority" height="32" referrerpolicy="no-referrer"></li>
           <li><img src="https://shor.co.il/wp-content/uploads/2026/03/logo11.svg" alt="Shor Tabachnik" height="32" referrerpolicy="no-referrer"></li>
           <li><img src="https://www.altman.co.il/wp-content/uploads/2025/11/34210_EN_Logo-01.png" alt="Altman" height="32" referrerpolicy="no-referrer"></li>
           <li><img src="https://companieslogo.com/img/orig/STRS.TA_BIG-5331a6cf.svg?t=1751136651" alt="Strauss Group" height="32" referrerpolicy="no-referrer"></li>
@@ -451,9 +460,8 @@
           <li><img src="https://www.noveltypharma.com/wp-content/uploads/2024/05/novelty-pharma-logo-red-retina.png" alt="Novelty Pharma" height="32" referrerpolicy="no-referrer"></li>
           <li><img src="https://sanaplus.com/wp-content/uploads/2022/01/sanaplus-logo2.svg" alt="Sana+" height="32" class="logo-sm" referrerpolicy="no-referrer"></li>
           <li><img src="https://storage.googleapis.com/cdn-activ-inside-site-20/production/2021/02/logo-activinside.png" alt="Activ&#39;Inside" height="32" referrerpolicy="no-referrer"></li>
-          <li><img src="https://phyteo-laboratoire.com/wp-content/uploads/2026/04/LOGO-PHYTEO-QUADRI-1.png" alt="Phyteo" height="32" referrerpolicy="no-referrer"></li>
+          <li><img src="https://static.neopse.com/medias/p/807/site/f4/6e/13/f46e134087672f577fd13ad16d200a786c49ad74.png?v=v1" alt="Phyteo" height="32" referrerpolicy="no-referrer"></li>
           <li><img src="https://cvetevepruvetka.store/wp-content/uploads/2025/08/proviotic-logo.png" alt="Proviotic" height="32" referrerpolicy="no-referrer"></li>
-          <li><img src="/logos/biobar.svg" alt="BioBar" height="32" referrerpolicy="no-referrer"></li>
           <li><img src="https://mayven.co/cdn/shop/files/Layer_1_110x.svg?v=1694513325" alt="Mayven" height="32" referrerpolicy="no-referrer"></li>
         </ul>
       </div>
@@ -486,8 +494,9 @@
         </article>
         <article class="service">
           <span class="num">02</span>
-          <h3>Market entry and representation</h3>
-          <p>We represent global health companies in Israel as exclusive distributor, agent or licensee. We find the right brand, customer or partner to take your product to market, handle registration, arrange local manufacturing where it makes sense, and build its business in Israel.</p>
+          <h3>Market entry, representation and distribution</h3>
+          <p>We represent global health companies in Israel as exclusive distributor, agent or licensee. We find the right brand, customer or partner, handle registration, import and distribution, arrange local manufacturing where it makes sense, and build the business in Israel.</p>
+          <p class="proof">Distribution runs through our strategic partnership with a leading Israeli distributor: a 7,000 sqm Ministry of Health approved warehouse and reach to more than 3,000 points of sale.</p>
         </article>
       </div>
     </section>
@@ -535,8 +544,8 @@
       <div class="network">
         <h2 id="network-title">Part of a global network.</h2>
         <div class="network-body">
-          <img class="compass-logo" src="/compass-healthcare-white.png" alt="Compass Healthcare" width="240" height="32">
-          <p>Yonnovate is the Israeli network partner of <strong>Compass Healthcare</strong>, which supports the innovation and scouting efforts of health companies in 18 markets. Compass brings the global reach. Yonnovate delivers it in Israel.</p>
+          <a href="https://compasshealthcare.eu" target="_blank" rel="noopener" aria-label="Compass Healthcare website"><img class="compass-logo" src="/compass-healthcare-white.png" alt="Compass Healthcare" width="240" height="32"></a>
+          <p>Yonnovate is the Israeli network partner of <strong><a class="ext" href="https://compasshealthcare.eu" target="_blank" rel="noopener">Compass Healthcare</a></strong>, a global consumer healthcare network that represents more than 60 manufacturers, CDMOs and brands and supports their innovation and scouting efforts in 18 markets. Compass brings the global reach. Yonnovate delivers it in Israel.</p>
         </div>
       </div>
     </section>
@@ -551,7 +560,7 @@
           <h3>Yotam Hod</h3>
           <p class="role">Founder &amp; CEO</p>
           <p>Yotam has more than a decade of experience in healthcare innovation. He founded two life sciences and healthcare companies and raised millions of dollars as CEO. Throughout his career he has taken ideas from concept to product, bringing together science, regulation, manufacturing and commercial teams. He is regularly invited to speak at academic institutions and global conferences.</p>
-          <p>He is also Managing Partner, Israel &amp; Middle East at Compass Healthcare.</p>
+          <p>He is also Managing Partner, Israel &amp; Middle East at <a class="ext" href="https://compasshealthcare.eu" target="_blank" rel="noopener">Compass Healthcare</a>, giving Yonnovate direct access to products and partners worldwide.</p>
           <a class="li" href="https://www.linkedin.com/in/yotamhod/" target="_blank" rel="noopener"><span>LinkedIn</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h14M13 6.5 18.5 12 13 17.5"/></svg></a>
         </div>
       </div>
